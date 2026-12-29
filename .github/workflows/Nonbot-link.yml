@@ -406,7 +406,6 @@ jobs:
                               c.drawRoundRect(new RectF(61 - g, 24 - g, 77 + g, 52 + g), 6, 6, p);
                               c.drawRoundRect(new RectF(43 - g, 57 - g, 57 + g, 63 + g), 3, 3, p);
                               p.setStyle(Paint.Style.STROKE); p.setStrokeWidth(2 + g * 2);
-                              c.drawArc(new RectF(18, 40, 82, 76), 30, 120, false, p);
                               if (ring) c.drawCircle(50, 50, 47, p);
                           }
                       }
@@ -568,7 +567,7 @@ jobs:
                   html(c, g + "<i>— There’s nothing called perfect. —</i>" + e, 17).setGravity(Gravity.CENTER);
                   c = card(R.drawable.i_share, "Our Channels &amp; Links".replace("&amp;", "&"), null);
                   link(c, R.drawable.i_yt, "<b>YouTube Channel</b><br>@non.perfect21", "▶  Open", "https://youtube.com/@non.perfect21");
-                  link(c, R.drawable.i_globe, "<b>Our Website</b><br>non.perfect.odoo.com", "Visit", "https://non.perfect.odoo.com");
+                  link(c, R.drawable.i_globe, "<b>Our Website</b><br>non-perfect.odoo.com", "Visit", "https://non-perfect.odoo.com");
                   c = card(R.drawable.i_info, "App Info", null);
                   r = row(c);
                   t = col();
